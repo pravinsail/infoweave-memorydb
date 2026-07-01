@@ -1,5 +1,7 @@
 # InfoWeave MemoryDB
 
+> **Archived — no longer maintained.** This project is closed and will not receive further updates. The code remains public for reference.
+
 A tiny, fully local vector memory store and MCP server that gives LLMs persistent, searchable long-term memory — no network calls, no external API keys, no vector database service required.
 
 ## Motivation
